@@ -21,6 +21,17 @@ The two repositories sync frequently. Content changes in one are reflected in th
 
 **Important:** The `docs` repository accepts contributions to content files (`.md` files in `/content` and select `/data` sections like reusables only). Infrastructure files, workflows, and site-building code are not open for external modification.
 
+## Run the site locally
+
+Use the Node.js version specified by `engines.node` in `package.json`, then install dependencies and start the development server:
+
+```shell
+npm ci
+npm run dev
+```
+
+The site is available at [localhost:4000](http://localhost:4000). For local setup requirements and troubleshooting, see [development](./contributing/development.md).
+
 ## New to contributing
 
 Here are some resources to help you get started with open source contributions:
